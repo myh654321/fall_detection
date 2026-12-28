@@ -1,0 +1,18 @@
+# 模型与运行环境
+models/
+ollama/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pt
+
+# 测试视频与运行输出
+test_videos/
+runs/
+
+# 配置与文档
+*.json
+ALGORITHM.md
+USAGE.md
+.env
